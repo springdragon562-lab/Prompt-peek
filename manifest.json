@@ -1,0 +1,11 @@
+{
+  "display_name": "Prompt Peek",
+  "loading_order": 5,
+  "requires": [],
+  "optional": [],
+  "js": "prompt-peek.js",
+  "css": "prompt-peek.css",
+  "author": "Aki",
+  "version": "1.0.0",
+  "homePage": "https://github.com/springdragon562-lab/Prompt-Peek"
+}
